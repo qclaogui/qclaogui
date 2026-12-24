@@ -32,7 +32,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+YAML       1 hr 10 mins          ████████████████████████▒   96.85 %
+Makefile   1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
+Markdown   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.93 %
+JSON       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
 ```
 
 <!--END_SECTION:waka-->
